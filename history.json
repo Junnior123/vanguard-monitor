@@ -1,5 +1,17 @@
 [
   {
+    "fingerprint": "c8e71f270161e3a9813690f4d214985b207e51a5e5105c22e4421957b74242ea",
+    "items": [
+      "버전",
+      "배포 파일"
+    ],
+    "new_sha256": "1b5a8d6c245d8125ae1834c6c7f357b7e949bedf23bfe465bdc60d39e393ed5d",
+    "new_version": "1.19.4.11",
+    "old_sha256": "40adfabe8fc90d29a883a5f7de2c62850bfa95355cca9a63e3ad3440636f08b8",
+    "old_version": "1.19.3.24",
+    "time": "2026-12-17T05:26:30+09:00"
+  },
+  {
     "fingerprint": "8dd57f274b280a2196efb544eddcbf47e095170a64d10ebe30350c063bd91b90",
     "items": [
       "버전",
